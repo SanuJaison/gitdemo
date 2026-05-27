@@ -1,0 +1,4 @@
+git checkot -b branch_name
+git push orgin name
+git pull orgin main
+git checkot main
